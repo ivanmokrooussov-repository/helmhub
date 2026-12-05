@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>HelmHub</title>
+  <rect width="32" height="32" rx="7" fill="#000000"/>
+  <circle cx="16" cy="16" r="11" fill="none" stroke="#FFB03B" stroke-width="1.4"/>
+  <circle cx="16" cy="16" r="5.2" fill="#FFB03B"/>
+  <circle cx="25.4" cy="11.2" r="1.35" fill="#FFB03B"/>
+</svg>

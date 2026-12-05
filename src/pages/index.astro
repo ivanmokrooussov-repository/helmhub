@@ -1,0 +1,59 @@
+---
+import Base from "../layouts/Base.astro";
+import SiteCard from "../components/SiteCard.astro";
+import { hero, ownerName, xHandle, xProfileUrl } from "../config";
+import { sites } from "../data/sites";
+
+const description =
+  "HelmHub brings together Ivan Mokrooussov's free tools, directories, and guides. Descriptions and figures are copied from each site's homepage.";
+---
+
+<Base title={hero} description={description}>
+  <section class="hero">
+    <div>
+      <p class="eyebrow">6 sites · one hub</p>
+      <h1>{hero}</h1>
+      <p class="lede">
+        Independent projects by {ownerName}. Each card uses that site's own description and the figures published on its homepage.
+      </p>
+    </div>
+    <div class="sun" role="img" aria-label="A warm orange star on black, the HelmHub mark."></div>
+  </section>
+
+  <section class="block" aria-labelledby="sites-heading">
+    <h2 id="sites-heading">Sites</h2>
+    <p class="intro">
+      Six live sites, from browser tools and software directories to letters from Santa. Open any card to leave HelmHub.
+    </p>
+    <ul class="cards">
+      {sites.map((site) => <li><SiteCard site={site} /></li>)}
+    </ul>
+  </section>
+
+  <section class="follow" aria-labelledby="follow-heading">
+    <h2 id="follow-heading">Follow on X</h2>
+    <p>
+      {ownerName} is {xHandle} on X.
+    </p>
+    <p>
+      <a class="btn" href={xProfileUrl} rel="me noopener">Follow {xHandle}</a>
+    </p>
+  </section>
+
+  <section class="block note" aria-labelledby="about-heading">
+    <h2 id="about-heading">About</h2>
+    <p>
+      HelmHub is a home for independent projects by {ownerName}: free tools, directories, and guides. The sites are separate, and each one keeps its own pages.
+    </p>
+    <p>
+      Some pages on those projects contain clearly labelled affiliate links. An affiliate link never changes the price you pay. HelmHub itself has no affiliate links.
+    </p>
+    <p><a href="/about/">More about HelmHub</a></p>
+  </section>
+
+  <section class="block note" aria-labelledby="privacy-heading">
+    <h2 id="privacy-heading">Privacy</h2>
+    <p>HelmHub does not use tracking and does not set cookies. The pages are static files.</p>
+    <p><a href="/privacy/">Privacy note</a></p>
+  </section>
+</Base>

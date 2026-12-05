@@ -1,0 +1,35 @@
+---
+import { nav, siteName, xProfileUrl } from "../config";
+
+const path = Astro.url.pathname;
+
+function current(href: string) {
+  if (href === "/") return path === "/" ? "page" : undefined;
+  return path === href || path.startsWith(href) ? "page" : undefined;
+}
+---
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <img src="/favicon.svg" width="32" height="32" alt="" />
+      <span>{siteName}</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        {
+          nav.map((item) => (
+            <li>
+              <a href={item.href} aria-current={current(item.href)}>
+                {item.label}
+              </a>
+            </li>
+          ))
+        }
+        <li>
+          <a class="x-link" href={xProfileUrl} rel="me noopener">Follow on X</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
