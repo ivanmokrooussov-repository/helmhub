@@ -1,0 +1,45 @@
+---
+import type { HubSite } from "../data/sites";
+
+interface Props {
+  site: HubSite;
+}
+
+const { site } = Astro.props;
+const host = new URL(site.url).host;
+---
+
+<article class="card">
+  <h3>
+    <a href={site.url} rel="noopener noreferrer" target="_blank">
+      <span class="name">{site.name}</span>
+      <span class="host">{host}</span>
+      <span class="visually-hidden"> (opens in a new tab)</span>
+    </a>
+  </h3>
+  <p class="desc">{site.description}</p>
+  <ul class="stats">
+    {
+      site.stats.map((stat) => (
+        <li>
+          <strong>{stat.value}</strong>
+          <span>{stat.label}</span>
+        </li>
+      ))
+    }
+  </ul>
+</article>
+
+<style>
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+</style>

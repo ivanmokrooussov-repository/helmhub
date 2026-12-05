@@ -1,0 +1,90 @@
+/**
+ * HelmHub site list. Adding a site is one edit in this file.
+ * JSON-LD sameAs, the home cards, and the about list all read from here.
+ *
+ * Descriptions and stats were copied from each live homepage on 2026-12-05
+ * after an HTTP 200 response. Do not invent figures.
+ */
+export type SiteStat = {
+  value: string;
+  label: string;
+};
+
+export type HubSite = {
+  name: string;
+  url: string;
+  description: string;
+  stats: SiteStat[];
+};
+
+export const sites: HubSite[] = [
+  {
+    name: "UtilityHelm",
+    url: "https://utilityhelm.pages.dev/",
+    description: "Free browser tools for DNS, SEO, AI costs, and everyday developer work.",
+    stats: [
+      { value: "32", label: "tools" },
+      { value: "6", label: "groups" },
+      { value: "11", label: "priced models" },
+      { value: "2026-12-05", label: "prices checked" },
+    ],
+  },
+  {
+    name: "IndexHelm",
+    url: "https://indexhelm.pages.dev/",
+    description:
+      "137 AI tools, from local models and search engines to hosted APIs, coding assistants, and meeting tools.",
+    stats: [
+      { value: "137", label: "tools" },
+      { value: "14", label: "categories" },
+      { value: "89", label: "self-host / local" },
+      { value: "49", label: "commercial" },
+      { value: "0", label: "paid placements" },
+    ],
+  },
+  {
+    name: "PrivateAsync",
+    url: "https://privateasync.pages.dev/",
+    description: "A directory of privacy-focused and async team communication tools.",
+    stats: [
+      { value: "81", label: "tools" },
+      { value: "8", label: "categories" },
+      { value: "2026-11-26", label: "verified on every row" },
+    ],
+  },
+  {
+    name: "AI Model & Tool Review Hub",
+    url: "https://ai-model-review-hub.pages.dev/",
+    description:
+      "Practical AI model comparisons, free-tier limits, and transparent API cost math for freelancers and small teams.",
+    stats: [
+      { value: "4", label: "comparisons" },
+      { value: "November 25, 2026", label: "API prices checked" },
+      { value: "$2.99 USD", label: "Starter Pack on Gumroad" },
+    ],
+  },
+  {
+    name: "RecordHelm",
+    url: "https://recordhelm.pages.dev/",
+    description: "60 email deliverability, DMARC, DNS hosting, registrar and email hosting tools.",
+    stats: [
+      { value: "60", label: "tools" },
+      { value: "10", label: "categories" },
+      { value: "37", label: "with a free plan" },
+      { value: "8", label: "open source" },
+      { value: "0", label: "paid placements" },
+    ],
+  },
+  {
+    name: "Hollyberry Letters",
+    url: "https://hollyberryletters.com/",
+    description: "Personalized letters from Santa as a PDF, emailed to parents within 24 hours.",
+    stats: [
+      { value: "24 hours", label: "personalized letters emailed" },
+      { value: "December 23, 2026", label: "order by for delivery before Christmas" },
+      { value: "English, French, German, and Spanish", label: "languages" },
+      { value: "US$0", label: "free printable" },
+      { value: "Gatineau, Québec", label: "studio" },
+    ],
+  },
+];

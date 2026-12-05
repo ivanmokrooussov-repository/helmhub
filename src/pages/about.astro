@@ -1,0 +1,55 @@
+---
+import Base from "../layouts/Base.astro";
+import { ownerName } from "../config";
+import { sites } from "../data/sites";
+
+const description =
+  "HelmHub lists independent projects by Ivan Mokrooussov. Some of those sites label affiliate links. An affiliate link never changes the price. HelmHub has no affiliate links.";
+---
+
+<Base title="About" description={description}>
+  <article class="prose">
+    <h1>About</h1>
+    <p>
+      HelmHub is a home for independent projects by {ownerName}. It gathers free tools, directories, and guides that already live on their own sites.
+    </p>
+    <p>
+      The projects are separate. A description or figure on HelmHub is copied from that project's homepage, including the date when the project published one.
+    </p>
+    <h2>Affiliate links</h2>
+    <p>
+      Some pages on these projects contain clearly labelled affiliate links. An affiliate link never changes the price you pay. HelmHub itself has no affiliate links. Every card on the home page goes to the project's own address.
+    </p>
+    <h2>The sites</h2>
+    <ul class="site-list">
+      {
+        sites.map((site) => (
+          <li>
+            <a href={site.url} rel="noopener noreferrer" target="_blank">
+              <span class="list-name">
+                {site.name}
+                <span class="visually-hidden"> (opens in a new tab)</span>
+              </span>
+              <span class="host">{new URL(site.url).host}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <p><a href="/">Back to the hub</a></p>
+  </article>
+</Base>
+
+<style>
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+</style>
