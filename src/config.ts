@@ -12,9 +12,9 @@ export const siteUrl = "https://helmhub.pages.dev";
 export const xProfileUrl = "https://x.com/Mokroousso49370";
 export const xHandle = "@Mokroousso49370";
 
-export const ogImageUrl = "https://helmhub.pages.dev/og-star-v1.png";
+export const ogImageUrl = "https://helmhub.pages.dev/og-star-v2.png";
 export const ogImageAlt =
-  "HelmHub on a black card: a giant orange star with looping flares and a few planets, beside the words free tools, directories and guides, all in one place.";
+  "HelmHub on a black card: a giant orange star with looping flares, a few planets, and a field of small stars, beside the words free tools, directories and guides, all in one place.";
 
 /** Six project sites, then the owner's X profile. Built from src/data/sites.ts. */
 export const sameAs = [...sites.map((site) => site.url), xProfileUrl];

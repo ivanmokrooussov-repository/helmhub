@@ -47,7 +47,7 @@ export const sites: HubSite[] = [
     url: "https://privateasync.pages.dev/",
     description: "A directory of privacy-focused and async team communication tools.",
     stats: [
-      { value: "52", label: "tools" },
+      { value: "81", label: "tools" },
       { value: "8", label: "categories" },
       { value: "2026-11-26", label: "verified on every row" },
     ],
