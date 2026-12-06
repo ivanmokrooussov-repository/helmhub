@@ -2,8 +2,8 @@
  * HelmHub site list. Adding a site is one edit in this file.
  * JSON-LD sameAs, the home cards, and the about list all read from here.
  *
- * Descriptions and stats were copied from each live homepage on 2026-12-05
- * after an HTTP 200 response. Do not invent figures.
+ * Descriptions and stats were copied from each live homepage after an HTTP 200
+ * response (2026-12-05, StatusHelm on 2026-12-06). Do not invent figures.
  */
 export type SiteStat = {
   value: string;
@@ -85,6 +85,17 @@ export const sites: HubSite[] = [
       { value: "English, French, German, and Spanish", label: "languages" },
       { value: "US$0", label: "free printable" },
       { value: "Gatineau, Québec", label: "studio" },
+    ],
+  },
+  {
+    name: "StatusHelm",
+    url: "https://statushelm.pages.dev/",
+    description: "Free website checks plus honest hosting and monitoring guides.",
+    stats: [
+      { value: "9", label: "browser checks" },
+      { value: "43", label: "services listed" },
+      { value: "23", label: "with a free plan" },
+      { value: "0", label: "paid placements" },
     ],
   },
 ];
