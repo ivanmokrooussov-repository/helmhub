@@ -3,7 +3,8 @@
  * JSON-LD sameAs, the home cards, and the about list all read from here.
  *
  * Descriptions and stats were copied from each live homepage after an HTTP 200
- * response (2026-12-05, StatusHelm on 2026-12-06). Do not invent figures.
+ * response (2026-12-05, StatusHelm on 2026-12-06, DataHelm on 2026-12-07).
+ * Do not invent figures.
  */
 export type SiteStat = {
   value: string;
@@ -95,6 +96,18 @@ export const sites: HubSite[] = [
       { value: "9", label: "browser checks" },
       { value: "43", label: "services listed" },
       { value: "23", label: "with a free plan" },
+      { value: "0", label: "paid placements" },
+    ],
+  },
+  {
+    name: "DataHelm",
+    url: "https://datahelm.pages.dev/",
+    description:
+      "Free in-browser data tools (CSV, JSON, robots.txt, sitemaps) plus honest comparisons of scraping, proxy and data pipeline services.",
+    stats: [
+      { value: "17", label: "browser tools" },
+      { value: "26", label: "products listed" },
+      { value: "18", label: "with a free plan" },
       { value: "0", label: "paid placements" },
     ],
   },
