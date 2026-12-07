@@ -16,7 +16,7 @@ export const ogImageUrl = "https://helmhub.pages.dev/og-star-v2.png";
 export const ogImageAlt =
   "HelmHub on a black card: a giant orange star with looping flares, a few planets, and a field of small stars, beside the words free tools, directories and guides, all in one place.";
 
-/** Seven project sites, then the owner's X profile. Built from src/data/sites.ts. */
+/** Eight project sites, then the owner's X profile. Built from src/data/sites.ts. */
 export const sameAs = [...sites.map((site) => site.url), xProfileUrl];
 
 export const nav = [
