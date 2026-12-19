@@ -19,4 +19,4 @@ Edit `src/data/sites.ts`. The home cards, the about list, and the Organization /
 
 ## Privacy
 
-HelmHub does not use tracking or cookies, and it does not carry affiliate links. Some pages on the linked projects label affiliate links. Those links never change the price.
+This site uses Cloudflare Web Analytics, which sets no cookies and does not track you across sites. HelmHub does not carry affiliate links. Some pages on the linked projects label affiliate links. Those links never change the price.
