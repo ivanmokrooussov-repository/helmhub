@@ -1,11 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
 import SiteCard from "../components/SiteCard.astro";
-import { hero, ownerName, xHandle, xProfileUrl } from "../config";
+import { brandSummary, hero, ownerName, xHandle, xProfileUrl } from "../config";
 import { sites } from "../data/sites";
 
-const description =
-  "HelmHub brings together Ivan Mokrooussov's free tools, directories, and guides. Descriptions and figures are copied from each site's homepage.";
+const description = brandSummary;
 ---
 
 <Base title={hero} description={description}>
@@ -27,6 +26,11 @@ const description =
         decoding="async"
       />
     </picture>
+  </section>
+
+  <section class="block note" aria-labelledby="what-heading">
+    <h2 id="what-heading">What HelmHub is</h2>
+    <p>{brandSummary}</p>
   </section>
 
   <section class="block" aria-labelledby="sites-heading">
@@ -52,7 +56,7 @@ const description =
   <section class="block note" aria-labelledby="about-heading">
     <h2 id="about-heading">About</h2>
     <p>
-      HelmHub is a home for independent projects by {ownerName}: free tools, directories, and guides. The sites are separate, and each one keeps its own pages.
+      The sites are separate, and each one keeps its own pages. A description or figure on a card is copied from that project's homepage.
     </p>
     <p>
       Some pages on those projects contain clearly labelled affiliate links. An affiliate link never changes the price you pay. HelmHub itself has no affiliate links.

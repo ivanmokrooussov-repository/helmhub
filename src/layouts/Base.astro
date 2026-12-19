@@ -23,7 +23,8 @@ interface Props {
 
 const { title, description, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? siteUrl).href;
-const documentTitle = title === hero ? hero : `${title} · ${siteName}`;
+const siteHost = new URL(siteUrl).host;
+const documentTitle = `${title === hero ? hero : `${title} · ${siteName}`} (${siteHost})`;
 const blocks = jsonLd();
 ---
 

@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
-import { ownerName } from "../config";
+import { brandSummary } from "../config";
 import { sites } from "../data/sites";
 
 const description =
@@ -10,9 +10,7 @@ const description =
 <Base title="About" description={description}>
   <article class="prose">
     <h1>About</h1>
-    <p>
-      HelmHub is a home for independent projects by {ownerName}. It gathers free tools, directories, and guides that already live on their own sites.
-    </p>
+    <p>{brandSummary}</p>
     <p>
       The projects are separate. A description or figure on HelmHub is copied from that project's homepage, including the date when the project published one.
     </p>
