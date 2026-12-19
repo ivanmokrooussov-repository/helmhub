@@ -4,6 +4,7 @@
  *
  * Descriptions and stats were copied from each live homepage after an HTTP 200
  * response (2026-12-05, StatusHelm on 2026-12-06, DataHelm on 2026-12-07).
+ * PrivateAsync and the DataHelm product count were checked again on 2026-12-19.
  * Do not invent figures.
  */
 export type SiteStat = {
@@ -46,11 +47,11 @@ export const sites: HubSite[] = [
   {
     name: "PrivateAsync",
     url: "https://privateasync.pages.dev/",
-    description: "A directory of privacy-focused and async team communication tools.",
+    description: "A privacy-first directory of software for teams and small businesses.",
     stats: [
-      { value: "81", label: "tools" },
-      { value: "8", label: "categories" },
-      { value: "2026-11-26", label: "verified on every row" },
+      { value: "82", label: "tools" },
+      { value: "15", label: "categories" },
+      { value: "2026-11-26 to 2026-12-12", label: "verified dates" },
     ],
   },
   {
@@ -106,7 +107,7 @@ export const sites: HubSite[] = [
       "Free in-browser data tools (CSV, JSON, robots.txt, sitemaps) plus honest comparisons of scraping, proxy and data pipeline services.",
     stats: [
       { value: "17", label: "browser tools" },
-      { value: "26", label: "products listed" },
+      { value: "25", label: "products listed" },
       { value: "18", label: "with a free plan" },
       { value: "0", label: "paid placements" },
     ],
