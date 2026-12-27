@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://helmhub.pages.dev/sitemap.xml
-Sitemap: https://helmhub.pages.dev/sitemap-index.xml
+Sitemap: https://helmhubtools.com/sitemap.xml
+Sitemap: https://helmhubtools.com/sitemap-index.xml
