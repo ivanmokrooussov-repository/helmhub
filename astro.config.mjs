@@ -3,7 +3,7 @@ import sitemap from "@astrojs/sitemap";
 import { defineConfig } from "astro/config";
 
 // Public site URL. Keep this in sync with siteUrl in src/config.ts.
-const site = "https://helmhub.pages.dev";
+const site = "https://helmhubtools.com";
 
 export default defineConfig({
   site,

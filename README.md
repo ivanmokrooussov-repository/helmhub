@@ -2,7 +2,7 @@
 
 Static hub for Ivan Mokrooussov's independent sites: free tools, directories, and guides.
 
-The site is an Astro project with static output in `dist/`, ready for Cloudflare Pages Direct Upload at <https://helmhub.pages.dev>.
+HelmHub is live at <https://helmhubtools.com>. This repository is an Astro project with static output in `dist/`, hosted on Cloudflare Pages. Canonical URLs, sitemaps, and family links use that domain. Requests to `https://helmhub.pages.dev` and `https://www.helmhubtools.com` 301-redirect to `https://helmhubtools.com`.
 
 ## Build
 

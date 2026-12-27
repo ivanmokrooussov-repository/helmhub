@@ -7,12 +7,12 @@ export const ownerName = "Ivan Mokrooussov";
 export const hero = "HelmHub: free tools, directories and guides, all in one place";
 
 /** Keep this in sync with `site` in astro.config.mjs. No trailing slash. */
-export const siteUrl = "https://helmhub.pages.dev";
+export const siteUrl = "https://helmhubtools.com";
 
 export const xProfileUrl = "https://x.com/Mokroousso49370";
 export const xHandle = "@Mokroousso49370";
 
-export const ogImageUrl = "https://helmhub.pages.dev/og-star-v2.png";
+export const ogImageUrl = "https://helmhubtools.com/og-star-v2.png";
 export const ogImageAlt =
   "HelmHub on a black card: a giant orange star with looping flares, a few planets, and a field of small stars, beside the words free tools, directories and guides, all in one place.";
 

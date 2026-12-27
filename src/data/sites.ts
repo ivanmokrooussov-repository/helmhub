@@ -22,7 +22,7 @@ export type HubSite = {
 export const sites: HubSite[] = [
   {
     name: "UtilityHelm",
-    url: "https://utilityhelm.pages.dev/",
+    url: "https://utility.helmhubtools.com/",
     description: "Free browser tools for DNS, SEO, AI costs, and everyday developer work.",
     stats: [
       { value: "32", label: "tools" },
@@ -33,7 +33,7 @@ export const sites: HubSite[] = [
   },
   {
     name: "IndexHelm",
-    url: "https://indexhelm.pages.dev/",
+    url: "https://index.helmhubtools.com/",
     description:
       "137 AI tools, from local models and search engines to hosted APIs, coding assistants, and meeting tools.",
     stats: [
@@ -46,7 +46,7 @@ export const sites: HubSite[] = [
   },
   {
     name: "PrivateAsync",
-    url: "https://privateasync.pages.dev/",
+    url: "https://async.helmhubtools.com/",
     description: "A privacy-first directory of software for teams and small businesses.",
     stats: [
       { value: "82", label: "tools" },
@@ -56,7 +56,7 @@ export const sites: HubSite[] = [
   },
   {
     name: "AI Model & Tool Review Hub",
-    url: "https://ai-model-review-hub.pages.dev/",
+    url: "https://ai.helmhubtools.com/",
     description:
       "Practical AI model comparisons, free-tier limits, and transparent API cost math for freelancers and small teams.",
     stats: [
@@ -67,7 +67,7 @@ export const sites: HubSite[] = [
   },
   {
     name: "RecordHelm",
-    url: "https://recordhelm.pages.dev/",
+    url: "https://record.helmhubtools.com/",
     description: "60 email deliverability, DMARC, DNS hosting, registrar and email hosting tools.",
     stats: [
       { value: "60", label: "tools" },
@@ -91,7 +91,7 @@ export const sites: HubSite[] = [
   },
   {
     name: "StatusHelm",
-    url: "https://statushelm.pages.dev/",
+    url: "https://status.helmhubtools.com/",
     description: "Free website checks plus honest hosting and monitoring guides.",
     stats: [
       { value: "9", label: "browser checks" },
@@ -102,7 +102,7 @@ export const sites: HubSite[] = [
   },
   {
     name: "DataHelm",
-    url: "https://datahelm.pages.dev/",
+    url: "https://data.helmhubtools.com/",
     description:
       "Free in-browser data tools (CSV, JSON, robots.txt, sitemaps) plus honest comparisons of scraping, proxy and data pipeline services.",
     stats: [
