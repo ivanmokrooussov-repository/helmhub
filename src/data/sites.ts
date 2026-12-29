@@ -3,7 +3,8 @@
  * JSON-LD sameAs, the home cards, and the about list all read from here.
  *
  * Descriptions and stats were copied from each live homepage after an HTTP 200
- * response (2026-12-05, StatusHelm on 2026-12-06, DataHelm on 2026-12-07).
+ * response (2026-12-05, StatusHelm on 2026-12-06, DataHelm on 2026-12-07,
+ * DevToolsHelm on 2026-12-29).
  * PrivateAsync and the DataHelm product count were checked again on 2026-12-19.
  * Do not invent figures.
  */
@@ -110,6 +111,18 @@ export const sites: HubSite[] = [
       { value: "25", label: "products listed" },
       { value: "18", label: "with a free plan" },
       { value: "0", label: "paid placements" },
+    ],
+  },
+  {
+    name: "DevToolsHelm",
+    url: "https://devtools.helmhubtools.com/",
+    description:
+      "Free open-source developer tools that run in your browser, from JSON and JWT to hashes, regex, and text conversion.",
+    stats: [
+      { value: "14", label: "tools" },
+      { value: "5", label: "groups" },
+      { value: "100%", label: "client-side" },
+      { value: "MIT", label: "license" },
     ],
   },
 ];
