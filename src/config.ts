@@ -27,7 +27,7 @@ export const brandSummary = `HelmHub is a free website that links a family of fr
 /** Hostname, plus "Helm Hub" as the sister sites already write this hub's name. */
 export const alternateName = [siteHost, "Helm Hub"];
 
-/** Eight project sites, then the owner's X profile. Built from src/data/sites.ts. */
+/** Nine project sites, then the owner's X profile. Built from src/data/sites.ts. */
 export const sameAs = [...sites.map((site) => site.url), xProfileUrl];
 
 export const nav = [
